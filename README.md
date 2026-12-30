@@ -8,141 +8,147 @@ A house with cats in it is a nicer place to be, so tamed cats add to your comfor
 
 ![Tamed cats at home](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/house.jpg)
 
-## The cats
+## Finding cats
 
-There are over 50 different cats, and each biome has its own. Tabbies live in the Meadows, grey cats in the Black Forest and muddy strays in the Swamp. Further out there are black and whites in the snow, calicos on the Plains, gingers and Bengals in the Mistlands and black cats in the Ashlands.
+There are over 50 different cats, and they stick to their home biome. Tabbies live in the Meadows, grey cats in the Black Forest and muddy strays in the Swamp. Further out there are black and whites in the snow, calicos on the Plains, gingers and Bengals in the Mistlands and black cats in the Ashlands.
 
 ![One cat from each biome](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats_by_biome.jpg)
 
-Where a cat comes from decides how tough it is. A Meadows cat won't last long in a real fight, but one from the Ashlands can look after itself.
+Where a cat comes from also decides how tough it is. A Meadows tabby is a pet that will try its best. A Deep North cat can hold its own next to you in a fight.
 
-Most coats come in three lengths. The long-haired ones are harder to find.
+Most of them also turn up with longer fur. The fluffier the cat, the rarer it is.
 
-| ![Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby.jpg) | ![Fluffy Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby_Fluffy.jpg) | ![Extra Fluffy Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby_ExtraFluffy.jpg) |
-|:-:|:-:|:-:|
-| Short | Fluffy | Extra fluffy |
+![A tabby in all three fur lengths](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/fur_lengths.jpg)
 
-Norwegian Forest cats live in the Deep North. They come in seven colours and are the strongest cats in the game.
+### Special cats
+
+![Loxen, Galaxy, Water and Fire Cats](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/special_cats.jpg)
+
+The Fulings keep cats too. Their Loxen cats have a shaggy coat like a lox and a ruff of feathers like the ones their shamans wear. They only live in Fuling villages, so you'll have to get past the owners first.
+
+The Galaxy Cat glows blue and violet and only comes out at night in the Mountains. If you see a small blue light moving across the snow, go and look.
+
+The Water Cat is pale blue with a faint glow, which helps in the murk of the Swamp. You'll meet a lot of muddy strays before you find one.
+
+The Fire Cat is pale like ash, with patches that glow like embers. It lives in the Ashlands, and nothing about the place will make it easy to tame.
+
+### Norwegian Forest cats
+
+These are the big fluffy ones from the Deep North. They come in seven colours and are the toughest cats you can find.
 
 ![An orange Norwegian Forest cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/norwegian_forest.jpg)
 
-## Special cats
+### Loki
 
-Four cats are a bit stranger than the rest, and you'll have to go looking for them.
+Loki wears a crown and expects you to notice. You won't find him in the wild. Haldor sells Loki's Crown, and using it brings him to you, already tame.
 
-| ![Loxen Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/loxen_cat.jpg) | ![Galaxy Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/galaxy_cat.jpg) |
-|:-:|:-:|
-| Loxen Cat | Galaxy Cat |
-| ![Water Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/water_cat.jpg) | ![Fire Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/fire_cat.jpg) |
-| Water Cat | Fire Cat |
-
-### Loxen Cat
-
-The Fulings keep cats too. Theirs have a shaggy coat like a lox and a ruff of feathers like the ones their shamans wear. Loxen cats only live in Fuling villages, so you'll have to get past the owners first. They come in five colours.
-
-### Galaxy Cat
-
-A long-haired cat that glows blue and violet. It only comes out at night in the Mountains, and it's rare. If you see a small blue light moving across the snow, go and look.
-
-### Water Cat
-
-A pale blue cat that lives in the Swamp. It gives off a faint light, which helps in all that murk, but you'll meet a lot of muddy strays before you find one.
-
-### Fire Cat
-
-This one lives in the Ashlands. Its coat is pale like ash, with patches that glow like embers. It's rare, and nothing about the place it lives will make it easy to tame.
+![Loki](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Loki.jpg)
 
 ## Taming
 
-Wild cats run away if you run up to them, so walk or crouch. Drop some fish or grilled neck tail nearby and stay close while they eat. After that it works like taming any other animal, and catnip speeds it up.
+The hard part is getting close. Cats bolt if you run at them, so walk, or crouch to get right up to one. After that it's the same as taming a boar: drop some fish or grilled neck tail, stay nearby and wait. Using catnip on the cat speeds it up.
 
 ![Taming a wild cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/taming.jpg)
 
 ## Catnip
 
-Catnip grows wild in the Meadows, Black Forest, Plains and Mistlands. Wild cats can smell it. If there's a plant nearby they'll wander over, lie down and roll around in it, so a patch of catnip is a good place to wait for a cat.
+Catnip grows wild in the Meadows, Black Forest, Plains and Mistlands. Wild cats come from a good distance to roll in it, so a patch of catnip is a good place to wait for one.
 
 ![A wild cat rolling in catnip](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/catnip_wild.jpg)
 
-You can grow your own as well. Make seeds from dandelions at the workbench, then plant them with the cultivator like any other crop, or build Potted Catnip if you want it indoors. Both grow back after you pick them, and both attract wild cats.
+To grow your own, make seeds from dandelions at the workbench. Plant them with the cultivator, or put one in a pot at home. Either way the plant grows back after you pick it.
 
-Using catnip on a wild cat adds 10% taming and keeps it fed for five minutes.
+Wild catnip only appears in places nobody has explored yet. If your world is older than this version, head somewhere new.
 
-Wild catnip only grows in areas you haven't explored yet. In an old world you'll need to travel somewhere new to find it.
+## Living with cats
 
-## Life with a cat
+Leave a tamed cat alone and it will find something to do. It'll nap in a bed or a box, climb the cat tree, chase birds, or sit on a table you were about to use.
 
-When they have nothing to do, cats sleep, climb trees, chase birds and use whatever furniture is around. They like chairs and thrones, and they'll jump up on tables, chests, wardrobes and workbenches too.
+If you want company, sit down and press L. The nearest free cat will come and curl up on your lap.
 
-If you press L while you're sitting down, the nearest cat will come and sit on your lap.
-
-| ![A cat on the player's lap](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/lap.jpg) | ![A cat on a throne](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/throne.jpg) |
-|:-:|:-:|
-| Cat on your lap | Cat on a throne |
+![A cat on the player's lap and a cat on a throne](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/living.jpg)
 
 ## Giving orders
 
-There are two ways to tell a cat what to do.
+There are two menus, and most orders are in both. You can tell a cat to follow you, stay put or go home, choose how it fights, and send it hunting, patrolling, gathering or fishing.
 
-**The cat's own menu.** Walk up to a tamed cat, look at it and press Shift+E. This opens the menu for that cat. You can tell it to follow you, stay home or wander, set where its home is, choose how it fights, and send it hunting or fishing. You don't need to craft anything for this. Pressing E on its own opens the cat's inventory.
+For a cat right in front of you, look at it and press Shift+E. This is the cat's own menu and you don't need to craft anything for it. Pressing E on its own opens the cat's inventory.
 
-**The cat teaser.** This is a toy you craft at the workbench. Using it lists all the cats near you, so you can pick one and give it an order without walking over to it. You can also use it to call a cat to you.
+For a cat across the room, use the cat teaser. It's a feather on a stick with a bell, made at the workbench. Use it, pick one of the cats nearby, then pick an order. It can also call a cat to you.
 
-There's also a panel on the right of the screen that shows each cat's health and what it's doing.
+The panel on the right of the screen shows how each cat is doing.
 
-| ![Orders from the cat teaser](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/teaser_commands.jpg) | ![The cat panel](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/cat_panel.jpg) |
-|:-:|:-:|
-| Cat teaser menu | Cat panel |
+![The cat teaser menu and the cat panel](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/orders.jpg)
 
-## Food and bowls
+## Food and water
 
-Put a food bowl down, fill it, and your cats will come and eat when they feel like it. A good meal heals them and makes them hit harder for a while. Bowls take fish or cat food, which you make in the cauldron:
+Cats look after themselves as long as you keep their bowls topped up.
 
-- Wet food is made from the raw meat or fish of a biome. Food from harder biomes gives a better buff.
-- Dry food is made from fruit or vegetables and catnip. It fills more of the bowl but only gives the basic buff.
+Water bowls go down as cats drink from them. Press E on one to fill it again, which costs nothing.
 
-Water bowls never need filling. Food bowls come in steel or in red, green and cream glazes, and water bowls in plain ceramic or the same three glazes.
+Food bowls take fish or cat food. A fed cat heals over time and hits harder for a while. You make cat food in the cauldron:
+
+- Wet food uses the raw meat or fish of a biome. Harder biomes make better food.
+- Dry food uses catnip and berries or vegetables. It's the cheap way to keep a bowl full.
 
 ## Furniture
 
-All buildable items are in the Furniture tab of the hammer:
+All buildable items are in the Furniture tab of the hammer. You don't need to send cats to any of it. They'll find it.
+
+![Cat trees, a scratching post, beds and bowls](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/furniture.jpg)
+
+Cat trees, from cheapest to most expensive:
 
 - Scratching Tower
 - Cat Tree
 - Tall Cat Tree
 - Cat Condo
-- Branch Cat Tree
-- Potted Cat Tree
-- Old Oak Cat Tree
-- Pine Lookout
-- Scratching Post
-- Cat Box House
-- Cardboard Box
-- Cat Rug
-- Round and square cat beds, plain or in leather scrap, deer hide, troll hide, bjorn hide, wolf pelt, lox pelt, scale hide or asksvin hide
 
-![Cat trees, a scratching post, beds and bowls](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/furniture.jpg)
+Cat trees that look like real trees:
 
-The first four go up in tier. The Scratching Tower is covered in deer hide, the Cat Tree in troll hide, the Tall Cat Tree in wolf pelt and the Cat Condo in lox pelt.
-
-The next four look like real trees. The Branch and Potted Cat Trees are for indoors, and the Old Oak and Pine Lookout are for the garden.
+- Branch Cat Tree (indoor)
+- Potted Cat Tree (indoor)
+- Old Oak Cat Tree (outdoor)
+- Pine Lookout (outdoor)
 
 ![Branch, Potted, Old Oak and Pine Lookout cat trees](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/tree_shaped.jpg)
 
-You can give a cat its own bed. Press Shift+E on the bed to pick which cat gets it, and it will sleep there.
+Beds and boxes:
 
-| ![Cat condo next to a throne](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/cat_tree.jpg) | ![A cat in its bed](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/bed.jpg) |
-|:-:|:-:|
-| Cat condo | Round bed |
+- Round and square cat beds, plain or in eight kinds of hide
+- Cat Box House
+- Cardboard Box
+
+Everything else:
+
+- Cat Rug
+- Scratching Post
+- Food bowls in steel, red, green or cream
+- Water bowls in ceramic, red, green or cream
+- Potted Catnip
+
+To give a cat its own bed, press Shift+E on the bed and choose the cat.
+
+![A cat in its bed and the cat condo](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/furniture_use.jpg)
 
 ## Installing
 
-Install with a mod manager, or drop `PungusCats.dll` into `BepInEx/plugins`. It needs BepInExPack Valheim. For multiplayer, install it on the server and on every client.
+Use a mod manager, or drop `PungusCats.dll` into `BepInEx/plugins`. All it needs is BepInExPack Valheim. For multiplayer, put the same version on the server and on every client.
 
-Build costs, config options and a list of all the cats are on the [wiki page](https://github.com/Pungus/PungusCats-Public/blob/main/Wiki.md).
+Build costs, recipes, settings and pictures of all the coats are on the [wiki page](https://github.com/Pungus/PungusCats-Public/blob/main/Wiki.md).
 
 ## Credits
 
 - Stray cat models and animations by Red Deer, licensed for this mod.
 - Norwegian Forest cat model licensed for this mod.
 - ItemManager, PieceManager and CreatureManager by Blaxxun and Azumatt.
+
+### Use of AI
+
+Some of this mod's art was made with the help of AI (Claude), which wrote Blender scripts that generate the models and textures. That covers:
+
+- The fluffy, extra fluffy and Loxen versions of the stray cats, including their fur, and the darker coat on the Muddy Stray.
+- The extra fur on the Norwegian Forest cats, their six other colours, and Loki's coat.
+- The furniture and props: cat trees, beds, bowls, catnip and the cat teaser.
+
+The original cat models, rigs and animations are not AI-made. They're the licensed ones credited above.
