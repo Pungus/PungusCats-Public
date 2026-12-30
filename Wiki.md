@@ -182,9 +182,8 @@ Look at a tamed cat from close up. Press E to open its inventory, or Shift+E to 
 | State | Idle, Follow or Stay Home. |
 | Follow distance | How close the cat stays when it follows you. |
 | Area | Sets where the cat's home is and how far it may wander from it. |
-| Tasks | Standing jobs such as hunting, patrolling and gathering. |
-| Work | Fishing. |
-| Commands | One-off orders: clear the task, deposit its inventory, return home or sleep. |
+| Tasks | Standing jobs: hunt, patrol, gather or fish. No Task stops the current one. |
+| Commands | One-off orders: deposit its inventory, return home or sleep. |
 | Sit Nearby | The cat sits down beside you. |
 | Come to Lap | Only shows up while you are sitting down. |
 
@@ -207,7 +206,7 @@ Use it from your hotbar to open a menu of nearby cats. Pick a cat to see its ord
 | Summon | Calls the cat to you. |
 | Inventory | Opens the cat's inventory. |
 | Tactics | Passive, Defensive or Aggressive. |
-| Tasks | A standing job such as hunting (None stops it), or a one-off: Deposit Inventory to drop off what it's carrying, Return Home, or Sleep to send it to bed. |
+| Tasks | A standing job: hunt, patrol, gather or fish (None stops it), or a one-off: Deposit Inventory to drop off what it's carrying, Return Home, or Sleep to send it to bed. |
 | Sit Nearby | The cat sits down beside you. |
 | Come to Lap | Only shows up while you are sitting down. |
 
