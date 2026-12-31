@@ -12,16 +12,28 @@ Cats make the home area more comfortable! When you're in shelter you get 1 comfo
 
 Cats come in over 50 different colors and coats, across the various biomes. Tabbies live in the Meadows, grey cats in the Black Forest and muddy strays in the Swamp. Further out there are black and whites in the snow, calicos on the Plains, gingers and Bengals in the Mistlands and black cats in the Ashlands.
 
-![One cat from each biome](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats_by_biome.jpg)
+| ![Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby.jpg) | ![Striped Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby_2.jpg) | ![Grey](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Grey.jpg) | ![Smoky Grey](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Grey1.jpg) |
+|:-:|:-:|:-:|:-:|
+| Tabby | Striped Tabby | Grey | Smoky Grey |
+| ![Muddy Stray](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Muddy.jpg) | ![Fluffy Black and White](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_BlkWht_Fluffy.jpg) | ![Calico](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Cali.jpg) | ![Bengal](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Bengal.jpg) |
+| Muddy Stray | Black and White | Calico | Bengal |
+| ![Ginger](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Ging.jpg) | ![Spotted](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Spot.jpg) | ![Black](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Black.jpg) | |
+| Ginger | Spotted | Black | |
 
 A cats biome decides how tough it is - A black forest kitty is stronger than a meadows kitty
 
 
-![A tabby in all three fur lengths](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/fur_lengths.jpg)
+| ![Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby.jpg) | ![Fluffy Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby_Fluffy.jpg) | ![Extra Fluffy Tabby](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Tabby_ExtraFluffy.jpg) |
+|:-:|:-:|:-:|
+| Short | Fluffy | Extra fluffy |
 
 ### Special cats
 
-![Loxen, Galaxy, Water and Fire Cats](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/special_cats.jpg)
+| ![Loxen Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/loxen_cat.jpg) | ![Galaxy Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/galaxy_cat.jpg) |
+|:-:|:-:|
+| Loxen Cat | Galaxy Cat |
+| ![Water Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/water_cat.jpg) | ![Fire Cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/fire_cat.jpg) |
+| Water Cat | Fire Cat |
 
 The Fulings keep cats too. Their Loxen cats have a shaggy coat like a lox and a ruff of feathers like the ones their shamans wear. They only live in Fuling villages, so you'll have to get past the owners first.
 
@@ -35,7 +47,11 @@ The Fire Cat is black as charcoal, with glowing cracks running through its coat 
 
 These are the big fluffy ones from the Deep North. They come in seven colours and are the toughest cats you can find.
 
-![An orange Norwegian Forest cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/norwegian_forest.jpg)
+| ![Natural](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Maincoon.jpg) | ![Orange](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Maincoon_Orange.jpg) | ![Black Smoke](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Maincoon_Black.jpg) | ![Silver](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Maincoon_Silver.jpg) |
+|:-:|:-:|:-:|:-:|
+| Natural | Orange | Black Smoke | Silver |
+| ![White](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Maincoon_White.jpg) | ![Tortoiseshell](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Maincoon_Tortie.jpg) | ![Tuxedo](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Maincoon_Tuxedo.jpg) | |
+| White | Tortie | Tuxedo | |
 
 ### Loki and Pixie
 
@@ -71,7 +87,9 @@ Leave a tamed cat alone and it will find something to do. It'll nap in a bed or 
 
 If you want company, sit down and press L. The nearest free cat will come and curl up on your lap.
 
-![A cat on the player's lap and a cat on a throne](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/living.jpg)
+| ![A cat on the player's lap](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/lap.jpg) | ![A cat claims the throne](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/throne.jpg) |
+|:-:|:-:|
+| Cat on your lap | Cat on a throne |
 
 ## Giving orders
 
@@ -79,9 +97,13 @@ Individual Cats have their own menus via Shift+E. You can tell a cat to follow y
 
 To control any tamed cat, use the cat teaser. It's a feather on a stick with a bell, made at the workbench. Use it, pick one of the cats nearby, then pick an order. It can also call a cat to you.
 
+| ![Picking a cat with the teaser](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/teaser_picker.jpg) | ![Orders for one cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/teaser_commands.jpg) |
+|:-:|:-:|
+| Pick a cat | Give it an order |
+
 The panel on the right of the screen shows how each cat is doing.
 
-![The cat teaser menu and the cat panel](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/orders.jpg)
+![The cat panel](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/cat_panel.jpg)
 
 ## Food and water
 
@@ -132,7 +154,9 @@ Everything else:
 
 To give a cat its own bed, press Shift+E on the bed and choose the cat.
 
-![A cat in its bed and the cat condo](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/furniture_use.jpg)
+| ![A cat in its bed](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/bed.jpg) | ![The cat condo next to a throne](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/cat_tree.jpg) |
+|:-:|:-:|
+| Round bed | Cat condo |
 
 ## Installing
 
