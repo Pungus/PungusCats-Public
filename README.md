@@ -51,7 +51,9 @@ Pixie is a tortoiseshell with a red collar and a bell. She's Haldor's other cat,
 
 ## Taming
 
-The hard part is getting close. Cats bolt if you run at them, so walk, or crouch to get right up to one. After that it's the same as taming a boar: drop some fish or grilled neck tail, stay nearby and wait. Using catnip on the cat speeds it up.
+The hard part is getting close. Cats bolt if you run at them, so walk, or crouch to get right up to one. After that it's the same as taming a boar: drop some fish or grilled neck tail, stay nearby and wait.
+
+Catnip is for taming too. Look at a wild cat and use catnip from your hotbar. It counts as food, and each one adds 10% taming straight away. You can tame a cat with catnip alone, or use it to speed things up.
 
 ![Taming a wild cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/taming.jpg)
 

@@ -91,7 +91,7 @@ The hard part is getting close. A cat will bolt if you run within about 10 m of 
 
 After that it's the same as taming a boar. Drop some raw fish, cooked fish or grilled neck tail, stay nearby and wait. Look at the cat to see how far along it is.
 
-If you have catnip, look at the cat and use it from your hotbar. That's 10% taming straight away, and the cat stays fed for five minutes. It won't take any more for a minute after that.
+Catnip is the quickest way to tame a cat, and it works with or without other food. Look at the cat and use the catnip from your hotbar. Each one adds 10% taming straight away and keeps the cat fed for five minutes, so it carries on taming while you stay nearby. Wait a minute before giving it another.
 
 ## Catnip
 
