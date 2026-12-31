@@ -29,7 +29,7 @@ The Galaxy Cat is black and violet with stars drifting through its fur, and only
 
 The Water Cat is bright turquoise with light rippling over it, and lives in the Swamp.
 
-The Fire Cat is black as charcoal, with glowing cracks running through its coat and real flames along its back and tail. It lives in the Ashlands.
+The Fire Cat is black as charcoal, with glowing cracks running through its coat, a mane of fire, and flames along its back and tail. It lives in the Ashlands.
 
 ### Norwegian Forest cats
 
@@ -41,11 +41,11 @@ These are the big fluffy ones from the Deep North. They come in seven colours an
 
 ![Loki and Pixie](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/cats_loki_and_pixie.jpg)
 
-Loki wears a crown and expects you to notice. You won't find him in the wild. Haldor sells Loki's Crown, and using it brings him to you, already tame.
+You won't find these two in the wild. Haldor sells Loki's Crown and Pixie's Collar. Use one and that cat comes to you, already tame.
 
-He also knows magic. He heals you when you're hurt, throws a shield around his friends when a fight starts, and hits back with lightning and a floating orb that fires ice at anything nearby. Nothing can kill him, which he'd like you to know.
+Loki can't be killed, and he fights with magic. He heals and shields you and your tame animals, and attacks with lightning and a floating orb that shoots ice at nearby enemies.
 
-Pixie is a tortoiseshell with green eyes, a red collar and a bell. She's Haldor's other cat, and buying Pixie's Collar works the same way as the crown. She doesn't have any magic, but her claws hit as hard as a Norwegian Forest cat's.
+Pixie is a tortoiseshell with green eyes, a red collar and a bell. She has no magic, but her claws hit as hard as a Norwegian Forest cat's.
 
 ## Taming
 
@@ -128,7 +128,7 @@ Everything else:
 
 - Cat Rug
 - Scratching Post
-- Food bowls in steel, red, green or cream
+- Food bowls in wood, bronze, iron, silver, black metal, black marble, flametal or gold. Better ones hold more.
 - Water bowls in ceramic, red, green or cream
 - Potted Catnip
 

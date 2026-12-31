@@ -40,7 +40,7 @@ Most of these also turn up with longer fur. The fluffier the cat, the rarer it i
 
 Loxen cats live in Fuling villages and nowhere else, one cat at a time. They have lox fur and a shaman's feather ruff, and come in tabby, grey, black, ginger and calico.
 
-The Galaxy Cat, black and violet and full of stars, is in the Mountains, but only at night. The Water Cat shares the Swamp with the muddy strays, and its bright turquoise coat is the best way to spot it. The Fire Cat, black with glowing cracks and flames along its back, is somewhere in the Ashlands. All three are rare, so don't expect to find one on your first trip.
+The Galaxy Cat, black and violet and full of stars, is in the Mountains, but only at night. The Water Cat shares the Swamp with the muddy strays, and its bright turquoise coat is the best way to spot it. The Fire Cat, black with glowing cracks, a mane of fire and flames along its back, is somewhere in the Ashlands. All three are rare, so don't expect to find one on your first trip.
 
 ### Norwegian Forest cats
 
@@ -52,20 +52,16 @@ These are the big fluffy ones from the Deep North. The natural coat is the one y
 
 ![Loki and Pixie](images/cats_loki_and_pixie.jpg)
 
-Loki wears a crown and expects you to notice. You won't find him in the wild.
-
-Haldor sells Loki's Crown for 1500 coins. Use it from your inventory and Loki shows up, already tame. The crown is used up.
+You won't find these two in the wild. Haldor sells Loki's Crown and Pixie's Collar for 1500 coins each. Use one from your inventory and that cat comes to you, already tame. The item is used up.
 
 Loki can't be killed and never gets tired. His claws don't do much, about the same as a Meadows cat's. His magic does the real damage. He knows four spells, which he casts by himself:
 
 - Heal: when you or a tame animal within 12 m drops below 60% health, he gives back about a third of it.
-- Shield: a bubble like the ones Fuling shamans use, for you and nearby tame animals. He doesn't bother with one himself. It soaks up 300 damage and lasts up to 40 seconds.
+- Shield: a bubble like the ones Fuling shamans use, for you and nearby tame animals, but not himself. It soaks up 300 damage and lasts up to 40 seconds.
 - Orb: he stretches and calls up a floating orb that shoots ice at every enemy within 18 m for 9 seconds.
 - Lightning bolt: a straight shot at whatever he's fighting.
 
-Pixie is a tortoiseshell with green eyes, a red collar and a bell.
-
-Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She doesn't have any magic, but her claws hit as hard as a Norwegian Forest cat's. Her health is the same as a Plains cat's.
+Pixie is a tortoiseshell with green eyes, a red collar and a bell. She has no magic, but her claws hit as hard as a Norwegian Forest cat's. Her health is the same as a Plains cat's.
 
 ## Taming
 
@@ -131,7 +127,7 @@ Cats look after themselves as long as you keep their bowls topped up.
 
 A water bowl holds 10 drinks and a cat takes one each visit. You can see the water go down. When it runs low, press E on the bowl to fill it again. It doesn't cost anything. Cats ignore an empty one.
 
-A food bowl holds 10 servings, and a hungry cat will get through a few of those in one sitting. Press E to add food from your inventory, starting with cat food and then fish, or use something on the bowl from your hotbar.
+A wooden food bowl holds 10 servings and better ones hold more, up to 45 in gold. A hungry cat will get through a few of those in one sitting. Press E to add food from your inventory, starting with cat food and then fish, or use something on the bowl from your hotbar.
 
 A fed cat heals over time and hits harder for 10 minutes. Better food does more. If you mix foods, the whole bowl counts as the best one in it until it's empty.
 
@@ -190,15 +186,27 @@ Hide beds come in leather scrap, deer, troll, bjorn, wolf, lox, scale and asksvi
 |---|---|
 | Cat Rug | 4 leather scraps, 2 deer hide |
 | Scratching Post | 8 wood, 2 deer hide |
-| Cat Food Bowl (steel) | 1 iron |
 | Cat Water Bowl (ceramic) | 3 stone, 1 resin |
-| Food or water bowl in red, green or cream | 3 stone, 1 resin |
+| Water bowl in red, green or cream | 3 stone, 1 resin |
 | Potted Catnip | 4 stone, 1 catnip seed |
 | Catnip Sapling | 1 catnip seed |
 
 ![Cat Box House, Cardboard Box, Scratching Post, Cat Rug and Potted Catnip](images/furniture_boxes_and_extras.jpg)
 
+| Food bowl | Holds | Cost |
+|---|---|---|
+| Wooden | 10 servings | 5 wood |
+| Bronze | 15 servings | 1 bronze |
+| Iron | 20 servings | 1 iron |
+| Silver | 25 servings | 1 silver |
+| Black Metal | 30 servings | 1 black metal |
+| Black Marble | 35 servings | 4 black marble |
+| Flametal | 40 servings | 1 flametal |
+| Gold | 45 servings | 1 gold |
+
 ![Food and water bowls](images/furniture_bowls.jpg)
+
+If you already have a steel food bowl, it's now the iron one. Red, green and cream food bowls stay where you put them and still hold 10, but you can't build new ones.
 
 ## Installing and settings
 
