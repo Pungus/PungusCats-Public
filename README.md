@@ -1,22 +1,21 @@
 ![PungusCats](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/banner.jpg)
 
-This mod adds wild cats to Valheim. Every biome has its own, and most of them want nothing to do with you. Bring some fish, don't run at them, and you can usually change their mind.
+PungusCats adds wild cats to Valheim. Every biome has its own Cats waiting for you to find, tame and bring home!
 
-Once a cat is tame it moves in. It'll follow you around, fight whatever you're fighting, sit on your throne and get under your feet while you're cooking. Some of them have a problem with Hugin. We don't know why.
+Once a cat is tame it becomes your friend! It'll follow you around, fight whatever you're fighting, sit on your beds and chairs and get under your feet while you're at the base.
 
-They're good for the house too. When you're in shelter you get 1 comfort for each biome your nearby cats come from, so it's worth collecting a few different ones.
+Cats make the home area more comfortable! When you're in shelter you get 1 comfort for each tier of Cat, so it's worth collecting a few different ones.
 
 ![Tamed cats at home](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/house.jpg)
 
 ## Finding cats
 
-There are over 50 different cats, and they stick to their home biome. Tabbies live in the Meadows, grey cats in the Black Forest and muddy strays in the Swamp. Further out there are black and whites in the snow, calicos on the Plains, gingers and Bengals in the Mistlands and black cats in the Ashlands.
+Cats come in over 50 different colors and coats, across the various biomes. Tabbies live in the Meadows, grey cats in the Black Forest and muddy strays in the Swamp. Further out there are black and whites in the snow, calicos on the Plains, gingers and Bengals in the Mistlands and black cats in the Ashlands.
 
 ![One cat from each biome](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats_by_biome.jpg)
 
-Where a cat comes from also decides how tough it is. A Meadows tabby is a pet that will try its best. A Deep North cat can hold its own next to you in a fight.
+A cats biome decides how tough it is - A black forest kitty is stronger than a meadows kitty
 
-Most of them also turn up with longer fur. The fluffier the cat, the rarer it is.
 
 ![A tabby in all three fur lengths](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/fur_lengths.jpg)
 
@@ -26,11 +25,11 @@ Most of them also turn up with longer fur. The fluffier the cat, the rarer it is
 
 The Fulings keep cats too. Their Loxen cats have a shaggy coat like a lox and a ruff of feathers like the ones their shamans wear. They only live in Fuling villages, so you'll have to get past the owners first.
 
-The Galaxy Cat is the colour of the night sky, black and violet with stars drifting through its fur. It lives in the Mountains and only comes out at night, so look for the stars moving across the snow.
+The Galaxy Cat is black and violet with stars drifting through its fur, and only comes out at night in the Mountains.
 
-The Water Cat is bright turquoise with light rippling over it, which helps in the murk of the Swamp. You'll meet a lot of muddy strays before you find one.
+The Water Cat is bright turquoise with light rippling over it, and lives in the Swamp.
 
-The Fire Cat is black as charcoal, with glowing cracks running through its coat and real flames along its back and tail. It lives in the Ashlands, and nothing about the place will make it easy to tame.
+The Fire Cat is black as charcoal, with glowing cracks running through its coat and real flames along its back and tail. It lives in the Ashlands.
 
 ### Norwegian Forest cats
 
@@ -58,13 +57,11 @@ The hard part is getting close. Cats bolt if you run at them, so walk, or crouch
 
 ## Catnip
 
-Catnip grows wild in the Meadows, Black Forest, Plains and Mistlands. Wild cats come from a good distance to roll in it, so a patch of catnip is a good place to wait for one.
+Catnip grows wild in the Meadows, Black Forest, Plains and Mistlands. Catnip will attract wild cats, so a patch of catnip is a good place to wait for one.
 
 ![A wild cat rolling in catnip](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/catnip_wild.jpg)
 
-To grow your own, make seeds from dandelions at the workbench. Plant them with the cultivator, or put one in a pot at home. Either way the plant grows back after you pick it.
-
-Wild catnip only appears in places nobody has explored yet. If your world is older than this version, head somewhere new.
+To grow your own, make seeds at the workbench. Plant them with the cultivator, or put one in a pot at home.
 
 ## Living with cats
 
@@ -76,11 +73,9 @@ If you want company, sit down and press L. The nearest free cat will come and cu
 
 ## Giving orders
 
-There are two menus, and most orders are in both. You can tell a cat to follow you, stay put or go home, choose how it fights, and send it hunting, patrolling, gathering or fishing.
+Individual Cats have their own menus via Shift+E. You can tell a cat to follow you, stay put or go home, choose how it fights, and send it hunting, patrolling, gathering or fishing.
 
-For a cat right in front of you, look at it and press Shift+E. This is the cat's own menu and you don't need to craft anything for it. Pressing E on its own opens the cat's inventory.
-
-For a cat across the room, use the cat teaser. It's a feather on a stick with a bell, made at the workbench. Use it, pick one of the cats nearby, then pick an order. It can also call a cat to you.
+To control any tamed cat, use the cat teaser. It's a feather on a stick with a bell, made at the workbench. Use it, pick one of the cats nearby, then pick an order. It can also call a cat to you.
 
 The panel on the right of the screen shows how each cat is doing.
 
