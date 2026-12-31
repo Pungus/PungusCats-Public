@@ -52,7 +52,7 @@ Most of these also turn up with longer fur. The fluffier the cat, the rarer it i
 
 Loxen cats live in Fuling villages and nowhere else, one cat at a time. They have lox fur and a shaman's feather ruff, and come in tabby, grey, black, ginger and calico.
 
-The Galaxy Cat is in the Mountains, but only at night. The Water Cat shares the Swamp with the muddy strays, and its faint glow is the best way to spot it. The Fire Cat is somewhere in the Ashlands. All three are rare, so don't expect to find one on your first trip.
+The Galaxy Cat, black and violet and full of stars, is in the Mountains, but only at night. The Water Cat shares the Swamp with the muddy strays, and its bright turquoise coat is the best way to spot it. The Fire Cat, black with glowing cracks and flames along its back, is somewhere in the Ashlands. All three are rare, so don't expect to find one on your first trip.
 
 ### Norwegian Forest cats
 
@@ -64,9 +64,19 @@ These are the big fluffy ones from the Deep North. The natural coat is the one y
 | <img src="images/coats/Cat_Maincoon_White.jpg" alt="White" width="170"> | <img src="images/coats/Cat_Maincoon_Tortie.jpg" alt="Tortoiseshell" width="170"> | <img src="images/coats/Cat_Maincoon_Tuxedo.jpg" alt="Tuxedo" width="170"> | |
 | White | Tortoiseshell | Tuxedo | |
 
-### Loki
+### Loki and Pixie
 
 | <img src="images/coats/Cat_Loki.jpg" alt="Loki" width="300"> | Loki wears a crown and expects you to notice. You won't find him in the wild.<br><br>Haldor sells Loki's Crown for 1500 coins. Use it from your inventory and Loki shows up, already tame. The crown is used up. |
+
+Loki can't be killed and never gets tired. He hits as hard as a Deep North cat, and he knows four spells, which he casts by himself:
+
+- Heal: when you or a tame animal within 12 m drops below 60% health, he gives back about a third of it.
+- Shield: a bubble like the ones Fuling shamans use, for you and nearby tame animals. He doesn't bother with one himself. It soaks up 300 damage and lasts up to 40 seconds.
+- Orb: he stretches and calls up a floating orb that shoots ice at every enemy within 18 m for 9 seconds.
+- Lightning bolt: a straight shot at whatever he's fighting.
+
+| <img src="images/coats/Cat_Pixie.jpg" alt="Pixie" width="300"> | Pixie is a tortoiseshell with yellow-green eyes, a red collar and a bell.<br><br>Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She has no magic, and she's as tough as a Plains cat. |
+|:-:|:--|
 |:-:|:--|
 
 ## Taming
@@ -246,7 +256,7 @@ Settings are in `BepInEx/config/Pungus.PungusCats.cfg`. On a server with Lock Co
 Some of this mod's art was made with the help of AI (Claude), which wrote Blender scripts that generate the models and textures. That covers:
 
 - The fluffy, extra fluffy and Loxen versions of the stray cats, including their fur, and the darker coat on the Muddy Stray.
-- The extra fur on the Norwegian Forest cats, their six other colours, and Loki's coat.
+- The extra fur on the Norwegian Forest cats, their six other colours, and Loki's and Pixie's coats.
 - The furniture and props: cat trees, beds, bowls, catnip and the cat teaser.
 
 The original cat models, rigs and animations are not AI-made. They're the licensed ones credited above.

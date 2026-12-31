@@ -1,10 +1,10 @@
 ![PungusCats](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/banner.jpg)
 
-The tenth world is a lonely place. You build a hall, light the fire, and then sit there on your own listening to the rain.
+This mod adds wild cats to Valheim. Every biome has its own, and most of them want nothing to do with you. Bring some fish, don't run at them, and you can usually change their mind.
 
-PungusCats gives you some company. There are cats out there in every biome, watching you from the long grass and running off when you get too close. Win one over with a bit of fish and some patience and it will follow you home, curl up in your house, steal your throne and rub against your legs while you're trying to cook. It will also fight for you, and it will go for Hugin if you let it.
+Once a cat is tame it moves in. It'll follow you around, fight whatever you're fighting, sit on your throne and get under your feet while you're cooking. Some of them have a problem with Hugin. We don't know why.
 
-A house with cats in it is a nicer place to be, so tamed cats add to your comfort when you're in shelter. You get 1 comfort for each biome your nearby cats come from, which is a good excuse to go and find them all.
+They're good for the house too. When you're in shelter you get 1 comfort for each biome your nearby cats come from, so it's worth collecting a few different ones.
 
 ![Tamed cats at home](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/house.jpg)
 
@@ -26,11 +26,11 @@ Most of them also turn up with longer fur. The fluffier the cat, the rarer it is
 
 The Fulings keep cats too. Their Loxen cats have a shaggy coat like a lox and a ruff of feathers like the ones their shamans wear. They only live in Fuling villages, so you'll have to get past the owners first.
 
-The Galaxy Cat glows blue and violet and only comes out at night in the Mountains. If you see a small blue light moving across the snow, go and look.
+The Galaxy Cat is the colour of the night sky, black and violet with stars drifting through its fur. It lives in the Mountains and only comes out at night, so look for the stars moving across the snow.
 
-The Water Cat is pale blue with a faint glow, which helps in the murk of the Swamp. You'll meet a lot of muddy strays before you find one.
+The Water Cat is bright turquoise with light rippling over it, which helps in the murk of the Swamp. You'll meet a lot of muddy strays before you find one.
 
-The Fire Cat is pale like ash, with patches that glow like embers. It lives in the Ashlands, and nothing about the place will make it easy to tame.
+The Fire Cat is black as charcoal, with glowing cracks running through its coat and real flames along its back and tail. It lives in the Ashlands, and nothing about the place will make it easy to tame.
 
 ### Norwegian Forest cats
 
@@ -38,11 +38,17 @@ These are the big fluffy ones from the Deep North. They come in seven colours an
 
 ![An orange Norwegian Forest cat](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/norwegian_forest.jpg)
 
-### Loki
+### Loki and Pixie
 
 Loki wears a crown and expects you to notice. You won't find him in the wild. Haldor sells Loki's Crown, and using it brings him to you, already tame.
 
+He also knows magic. He heals you when you're hurt, throws a shield around his friends when a fight starts, and hits back with lightning and a floating orb that fires ice at anything nearby. Nothing can kill him, which he'd like you to know.
+
 ![Loki](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Loki.jpg)
+
+Pixie is a tortoiseshell with a red collar and a bell. She's Haldor's other cat, and buying Pixie's Collar works the same way as the crown.
+
+![Pixie](https://raw.githubusercontent.com/Pungus/PungusCats-Public/main/images/coats/Cat_Pixie.jpg)
 
 ## Taming
 
@@ -148,7 +154,7 @@ Build costs, recipes, settings and pictures of all the coats are on the [wiki pa
 Some of this mod's art was made with the help of AI (Claude), which wrote Blender scripts that generate the models and textures. That covers:
 
 - The fluffy, extra fluffy and Loxen versions of the stray cats, including their fur, and the darker coat on the Muddy Stray.
-- The extra fur on the Norwegian Forest cats, their six other colours, and Loki's coat.
+- The extra fur on the Norwegian Forest cats, their six other colours, and Loki's and Pixie's coats.
 - The furniture and props: cat trees, beds, bowls, catnip and the cat teaser.
 
 The original cat models, rigs and animations are not AI-made. They're the licensed ones credited above.
