@@ -28,48 +28,15 @@ Cats stick to their home biome, so where you look decides what you find. It also
 | Ashlands | Black, Fire Cat | 700 | x6.5 |
 | Deep North | Norwegian Forest cats | 850 | x7.5 |
 
-<table>
-<tr>
-<td width="25%" align="center"><img src="images/cats/tabby.jpg" alt="Tabby" width="170"><br>Tabby</td>
-<td width="25%" align="center"><img src="images/cats/striped_tabby.jpg" alt="Striped Tabby" width="170"><br>Striped Tabby</td>
-<td width="25%" align="center"><img src="images/cats/grey.jpg" alt="Grey" width="170"><br>Grey</td>
-<td width="25%" align="center"><img src="images/cats/smoky_grey.jpg" alt="Smoky Grey" width="170"><br>Smoky Grey</td>
-</tr>
-<tr>
-<td width="25%" align="center"><img src="images/cats/muddy_stray.jpg" alt="Muddy Stray" width="170"><br>Muddy Stray</td>
-<td width="25%" align="center"><img src="images/cats/black_and_white.jpg" alt="Black and White" width="170"><br>Black and White</td>
-<td width="25%" align="center"><img src="images/cats/calico.jpg" alt="Calico" width="170"><br>Calico</td>
-<td width="25%" align="center"><img src="images/cats/bengal.jpg" alt="Bengal" width="170"><br>Bengal</td>
-</tr>
-<tr>
-<td width="25%" align="center"><img src="images/cats/ginger.jpg" alt="Ginger" width="170"><br>Ginger</td>
-<td width="25%" align="center"><img src="images/cats/spotted.jpg" alt="Spotted" width="170"><br>Spotted</td>
-<td width="25%" align="center"><img src="images/cats/black.jpg" alt="Black" width="170"><br>Black</td>
-<td width="25%"></td>
-</tr>
-</table>
+![Tabby, Striped Tabby, Grey, Smoky Grey, Muddy Stray, Black and White, Calico, Bengal, Ginger, Spotted and Black cats](images/cats_coats.jpg)
 
 Most of these also turn up with longer fur. The fluffier the cat, the rarer it is.
 
-<table>
-<tr>
-<td width="25%" align="center"><img src="images/cats/tabby.jpg" alt="Short" width="170"><br>Short</td>
-<td width="25%" align="center"><img src="images/cats/tabby_fluffy.jpg" alt="Fluffy" width="170"><br>Fluffy</td>
-<td width="25%" align="center"><img src="images/cats/tabby_extra_fluffy.jpg" alt="Extra fluffy" width="170"><br>Extra fluffy</td>
-<td width="25%"></td>
-</tr>
-</table>
+![A tabby with short, fluffy and extra fluffy fur](images/cats_fur_lengths.jpg)
 
 ### Special cats
 
-<table>
-<tr>
-<td width="25%" align="center"><img src="images/cats/loxen.jpg" alt="Loxen Cat" width="170"><br>Loxen Cat</td>
-<td width="25%" align="center"><img src="images/cats/galaxy.jpg" alt="Galaxy Cat" width="170"><br>Galaxy Cat</td>
-<td width="25%" align="center"><img src="images/cats/water.jpg" alt="Water Cat" width="170"><br>Water Cat</td>
-<td width="25%" align="center"><img src="images/cats/fire.jpg" alt="Fire Cat" width="170"><br>Fire Cat</td>
-</tr>
-</table>
+![Loxen Cat, Galaxy Cat, Water Cat and Fire Cat](images/cats_special.jpg)
 
 Loxen cats live in Fuling villages and nowhere else, one cat at a time. They have lox fur and a shaman's feather ruff, and come in tabby, grey, black, ginger and calico.
 
@@ -79,27 +46,15 @@ The Galaxy Cat, black and violet and full of stars, is in the Mountains, but onl
 
 These are the big fluffy ones from the Deep North. The natural coat is the one you'll see most, and the other six are harder to find.
 
-<table>
-<tr>
-<td width="25%" align="center"><img src="images/cats/forest_natural.jpg" alt="Natural" width="170"><br>Natural</td>
-<td width="25%" align="center"><img src="images/cats/forest_orange.jpg" alt="Orange" width="170"><br>Orange</td>
-<td width="25%" align="center"><img src="images/cats/forest_black_smoke.jpg" alt="Black Smoke" width="170"><br>Black Smoke</td>
-<td width="25%" align="center"><img src="images/cats/forest_silver.jpg" alt="Silver" width="170"><br>Silver</td>
-</tr>
-<tr>
-<td width="25%" align="center"><img src="images/cats/forest_white.jpg" alt="White" width="170"><br>White</td>
-<td width="25%" align="center"><img src="images/cats/forest_tortoiseshell.jpg" alt="Tortoiseshell" width="170"><br>Tortoiseshell</td>
-<td width="25%" align="center"><img src="images/cats/forest_tuxedo.jpg" alt="Tuxedo" width="170"><br>Tuxedo</td>
-<td width="25%"></td>
-</tr>
-</table>
+![The seven Norwegian Forest cat colours](images/cats_norwegian_forest.jpg)
 
 ### Loki and Pixie
 
-<table><tr>
-<td width="25%"><img src="images/cats/loki.jpg" alt="Loki" width="170"></td>
-<td>Loki wears a crown and expects you to notice. You won't find him in the wild.<br><br>Haldor sells Loki's Crown for 1500 coins. Use it from your inventory and Loki shows up, already tame. The crown is used up.</td>
-</tr></table>
+![Loki and Pixie](images/cats_loki_and_pixie.jpg)
+
+Loki wears a crown and expects you to notice. You won't find him in the wild.
+
+Haldor sells Loki's Crown for 1500 coins. Use it from your inventory and Loki shows up, already tame. The crown is used up.
 
 Loki can't be killed and never gets tired. His claws don't do much, about the same as a Meadows cat's. His magic does the real damage. He knows four spells, which he casts by himself:
 
@@ -108,10 +63,9 @@ Loki can't be killed and never gets tired. His claws don't do much, about the sa
 - Orb: he stretches and calls up a floating orb that shoots ice at every enemy within 18 m for 9 seconds.
 - Lightning bolt: a straight shot at whatever he's fighting.
 
-<table><tr>
-<td width="25%"><img src="images/cats/pixie.jpg" alt="Pixie" width="170"></td>
-<td>Pixie is a tortoiseshell with green eyes, a red collar and a bell.<br><br>Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She doesn't have any magic, but her claws hit as hard as a Norwegian Forest cat's. Her health is the same as a Plains cat's.</td>
-</tr></table>
+Pixie is a tortoiseshell with green eyes, a red collar and a bell.
+
+Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She doesn't have any magic, but her claws hit as hard as a Norwegian Forest cat's. Her health is the same as a Plains cat's.
 
 ## Taming
 
@@ -137,9 +91,7 @@ Wild cats will come from about 40 m away to roll in catnip, and up to three will
 
 ## Living with cats
 
-| <img src="images/house.jpg" alt="Cats around the house" width="360"> | <img src="images/throne.jpg" alt="A cat claims the throne" width="360"> |
-|:-:|:-:|
-| Cats in the house | Cat on a throne |
+![Cats in the house and a cat on a throne](images/pair_house_and_throne.jpg)
 
 Leave a tamed cat alone and it will find something to do. It'll nap in a bed or a box, climb the cat tree, sharpen its claws, or sit on a table you were about to use. Cats also climb trees, chase birds, rub against your legs and now and then have a go at Hugin.
 
@@ -156,9 +108,7 @@ If you want company, sit on a chair, bench or throne and press L. The nearest fr
 <td><img src="images/cat_panel.jpg" alt="The cat panel" width="220"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
 </tr></table>
 
-| <img src="images/teaser_picker.jpg" alt="Picking a cat with the teaser" width="360"> | <img src="images/teaser_commands.jpg" alt="Orders for one cat" width="360"> |
-|:-:|:-:|
-| Pick a cat | Give it an order |
+![Picking a cat with the teaser, then giving it an order](images/pair_teaser.jpg)
 
 | Order | What the cat does | Where |
 |---|---|---|
@@ -234,9 +184,7 @@ It's all in the Furniture tab of the hammer, apart from catnip saplings, which a
 
 Hide beds come in leather scrap, deer, troll, bjorn, wolf, lox, scale and asksvin. To give a cat its own bed, press Shift+E on the bed and choose the cat. You can't sleep in it yourself, sorry.
 
-| <img src="images/bed.jpg" alt="A cat in its bed" width="360"> | <img src="images/cat_tree.jpg" alt="The cat condo next to a throne" width="360"> |
-|:-:|:-:|
-| Round bed | Cat condo |
+![A cat in its bed and the cat condo](images/pair_bed_and_condo.jpg)
 
 | Everything else | Cost |
 |---|---|
