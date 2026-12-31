@@ -66,7 +66,10 @@ These are the big fluffy ones from the Deep North. The natural coat is the one y
 
 ### Loki and Pixie
 
-| <img src="images/coats/Cat_Loki.jpg" alt="Loki" width="300"> | Loki wears a crown and expects you to notice. You won't find him in the wild.<br><br>Haldor sells Loki's Crown for 1500 coins. Use it from your inventory and Loki shows up, already tame. The crown is used up. |
+<table><tr>
+<td><img src="images/coats/Cat_Loki.jpg" alt="Loki" width="300"></td>
+<td>Loki wears a crown and expects you to notice. You won't find him in the wild.<br><br>Haldor sells Loki's Crown for 1500 coins. Use it from your inventory and Loki shows up, already tame. The crown is used up.</td>
+</tr></table>
 
 Loki can't be killed and never gets tired. He hits as hard as a Deep North cat, and he knows four spells, which he casts by himself:
 
@@ -75,9 +78,10 @@ Loki can't be killed and never gets tired. He hits as hard as a Deep North cat, 
 - Orb: he stretches and calls up a floating orb that shoots ice at every enemy within 18 m for 9 seconds.
 - Lightning bolt: a straight shot at whatever he's fighting.
 
-| <img src="images/coats/Cat_Pixie.jpg" alt="Pixie" width="300"> | Pixie is a tortoiseshell with yellow-green eyes, a red collar and a bell.<br><br>Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She has no magic, and she's as tough as a Plains cat. |
-|:-:|:--|
-|:-:|:--|
+<table><tr>
+<td><img src="images/coats/Cat_Pixie.jpg" alt="Pixie" width="300"></td>
+<td>Pixie is a tortoiseshell with yellow-green eyes, a red collar and a bell.<br><br>Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She has no magic, and she's as tough as a Plains cat.</td>
+</tr></table>
 
 ## Taming
 
@@ -117,8 +121,10 @@ If you want company, sit on a chair, bench or throne and press L. The nearest fr
 
 ## Giving orders
 
-| There are two menus, and most orders are in both.<br><br>For a cat right in front of you, look at it and press Shift+E. Pressing E on its own opens its inventory.<br><br>For a cat across the room, use the cat teaser. It's a feather on a stick with a bell, made at the workbench from 2 wood, 3 feathers and 1 leather scrap. Use it from your hotbar, pick one of the cats nearby, then pick an order.<br><br>The panel on the right of the screen shows how each cat is doing: its health and stamina, what it's up to, and how rested and fed it is. | <img src="images/cat_panel.jpg" alt="The cat panel" width="220"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
-|:--|:-:|
+<table><tr>
+<td>There are two menus, and most orders are in both.<br><br>For a cat right in front of you, look at it and press Shift+E. Pressing E on its own opens its inventory.<br><br>For a cat across the room, use the cat teaser. It's a feather on a stick with a bell, made at the workbench from 2 wood, 3 feathers and 1 leather scrap. Use it from your hotbar, pick one of the cats nearby, then pick an order.<br><br>The panel on the right of the screen shows how each cat is doing: its health and stamina, what it's up to, and how rested and fed it is.</td>
+<td><img src="images/cat_panel.jpg" alt="The cat panel" width="220"><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+</tr></table>
 
 | <img src="images/teaser_picker.jpg" alt="Picking a cat with the teaser" width="360"> | <img src="images/teaser_commands.jpg" alt="Orders for one cat" width="360"> |
 |:-:|:-:|
