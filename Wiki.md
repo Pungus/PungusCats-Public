@@ -71,7 +71,7 @@ These are the big fluffy ones from the Deep North. The natural coat is the one y
 <td>Loki wears a crown and expects you to notice. You won't find him in the wild.<br><br>Haldor sells Loki's Crown for 1500 coins. Use it from your inventory and Loki shows up, already tame. The crown is used up.</td>
 </tr></table>
 
-Loki can't be killed and never gets tired. He hits as hard as a Deep North cat, and he knows four spells, which he casts by himself:
+Loki can't be killed and never gets tired. His claws don't do much, about the same as a Meadows cat's. His magic does the real damage. He knows four spells, which he casts by himself:
 
 - Heal: when you or a tame animal within 12 m drops below 60% health, he gives back about a third of it.
 - Shield: a bubble like the ones Fuling shamans use, for you and nearby tame animals. He doesn't bother with one himself. It soaks up 300 damage and lasts up to 40 seconds.
@@ -80,7 +80,7 @@ Loki can't be killed and never gets tired. He hits as hard as a Deep North cat, 
 
 <table><tr>
 <td><img src="images/coats/Cat_Pixie.jpg" alt="Pixie" width="300"></td>
-<td>Pixie is a tortoiseshell with yellow-green eyes, a red collar and a bell.<br><br>Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She has no magic, and she's as tough as a Plains cat.</td>
+<td>Pixie is a tortoiseshell with yellow-green eyes, a red collar and a bell.<br><br>Haldor sells Pixie's Collar for 1500 coins, and it works the same way as Loki's Crown. She has no magic, but she hits as hard as a Deep North cat. Her health is the same as a Plains cat's.</td>
 </tr></table>
 
 ## Taming
